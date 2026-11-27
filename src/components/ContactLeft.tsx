@@ -3,24 +3,31 @@ import { contactImg } from "../assets";
 
 const ContactLeft = () => {
   return (
-    <div className="w-full lgl:w-[35%] h-full bg-gradient-to-r from-[#0B1120] to-[#0B1120] p-4 lgl:p-8 rounded-lg shadow-shadowOne flex flex-col gap-8 justify-center">
+    <div className="w-full lgl:w-[35%] h-full bg-bodyColor border border-surface p-4 lgl:p-8 rounded-lg flex flex-col gap-8 justify-center">
       <img
         className="w-full h-64 object-cover rounded-lg mb-2"
         src={contactImg}
         alt="contactImg"
       />
       <div className="flex flex-col gap-4">
-        <h3 className="text-3xl font-bold text-white">Pranta Das</h3>
-        <p className="text-lg font-normal text-gray-400">
-          Frontend Developer || MERN Stack Developer
+        <h3 className="text-3xl font-bold text-lightText">Pranta Das</h3>
+        <p className="text-lg font-normal text-designColor">
+          Software Engineer | React, Next.js, TypeScript
         </p>
-        <p className="text-base text-gray-400 tracking-wide">
-          I'm a frontend-focused MERN junior developer, passionate about technology and eager to make an impact with a strong foundation in the MERN stack. I thrive on challenges and enjoy crafting dynamic, user-friendly web applications. Committed to continuous learning and staying updated with industry trends, I bring innovative solutions through my problem-solving skills and creative approach. As a team player, I value collaboration and effective communication and am excited to contribute my skills to the IT industry.
+        <p className="text-base text-mutedText tracking-wide">
+          I develop web applications and backend services with React, Next.js, TypeScript, Node.js, FastAPI, and Laravel. My work includes responsive UI, REST APIs, database migrations, webhook integrations, and technical SEO. Based in Dhaka, and open to international opportunities and relocation.
         </p>
-        <p className="text-base text-gray-400 flex items-center gap-2">
+        <a
+          href="/Pranta_Das_Software_Engineer_CV.pdf"
+          download="Pranta_Das_Software_Engineer_CV.pdf"
+          className="w-fit px-5 py-3 bg-designColor text-lightText text-sm uppercase tracking-wide inline-flex items-center justify-center rounded-md hover:opacity-90 transition-opacity duration-300"
+        >
+          Download CV
+        </a>
+        <p className="text-base text-mutedText flex items-center gap-2">
           Phone: <span className="text-lightText">+880 1863-618432</span>
         </p>
-        <p className="text-base text-gray-400 flex items-center gap-2">
+        <p className="text-base text-mutedText flex items-center gap-2">
           Email: <span className="text-lightText">daspranta7@gmail.com</span>
         </p>
       </div>

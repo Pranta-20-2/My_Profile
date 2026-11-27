@@ -50,7 +50,7 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="w-full py-20 border-b-[1px] border-b-gray-700"
+      className="w-full py-20 border-b-[1px] border-b-surface"
     >
       <FadeIn>
         <div className="flex justify-center items-center text-center">
@@ -59,21 +59,21 @@ const Contact = () => {
         <div className="w-full">
           <div className="w-full h-auto flex flex-col lgl:flex-row justify-between">
             <ContactLeft />
-            <div className="w-full lgl:w-[60%] h-full py-10 bg-gradient-to-r from-[#0B1120] to-[#0B1120] flex flex-col gap-8 p-4 lgl:p-8 rounded-lg shadow-shadowOne">
+            <div className="w-full lgl:w-[60%] h-full py-10 bg-bodyColor border border-surface flex flex-col gap-8 p-4 lgl:p-8 rounded-lg">
               <form className="w-full flex flex-col gap-4 lgl:gap-6 py-2 lgl:py-5">
                 {errMsg && (
-                  <p className="py-3 bg-gradient-to-r from-[#1e2024] to-[#23272b] shadow-shadowOne text-center text-orange-500 text-base tracking-wide animate-bounce">
+                  <p className="py-3 bg-surface border border-surface text-center text-lightText text-base tracking-wide ">
                     {errMsg}
                   </p>
                 )}
                 {successMsg && (
-                  <p className="py-3 bg-gradient-to-r from-[#1e2024] to-[#23272b] shadow-shadowOne text-center text-green-500 text-base tracking-wide animate-bounce">
+                  <p className="py-3 bg-surface border border-surface text-center text-lightText text-base tracking-wide ">
                     {successMsg}
                   </p>
                 )}
                 <div className="w-full flex flex-col lgl:flex-row gap-10">
                   <div className="w-full lgl:w-1/2 flex flex-col gap-4">
-                    <p className="text-sm text-gray-400 uppercase tracking-wide">
+                    <p className="text-sm text-mutedText uppercase tracking-wide">
                       Your name
                     </p>
                     <input
@@ -87,7 +87,7 @@ const Contact = () => {
                     />
                   </div>
                   <div className="w-full lgl:w-1/2 flex flex-col gap-4">
-                    <p className="text-sm text-gray-400 uppercase tracking-wide">
+                    <p className="text-sm text-mutedText uppercase tracking-wide">
                       Phone Number
                     </p>
                     <input
@@ -102,7 +102,7 @@ const Contact = () => {
                   </div>
                 </div>
                 <div className="flex flex-col gap-4">
-                  <p className="text-sm text-gray-400 uppercase tracking-wide">
+                  <p className="text-sm text-mutedText uppercase tracking-wide">
                     Email
                   </p>
                   <input
@@ -116,7 +116,7 @@ const Contact = () => {
                   />
                 </div>
                 <div className="flex flex-col gap-4">
-                  <p className="text-sm text-gray-400 uppercase tracking-wide">
+                  <p className="text-sm text-mutedText uppercase tracking-wide">
                     Subject
                   </p>
                   <input
@@ -130,7 +130,7 @@ const Contact = () => {
                   />
                 </div>
                 <div className="flex flex-col gap-4">
-                  <p className="text-sm text-gray-400 uppercase tracking-wide">
+                  <p className="text-sm text-mutedText uppercase tracking-wide">
                     Message
                   </p>
                   <textarea
@@ -146,18 +146,18 @@ const Contact = () => {
                 <div className="w-full">
                   <button
                     onClick={handleSend}
-                    className="w-full h-12 bg-[#141518] rounded-lg text-base text-gray-400 tracking-wider uppercase hover:text-white duration-300 hover:border-[1px] hover:border-designColor border-gray-600 border"
+                    className="w-full h-12 bg-designColor rounded-md text-base text-lightText tracking-wider uppercase hover:opacity-90 duration-300"
                   >
                     Send Message
                   </button>
                 </div>
                 {errMsg && (
-                  <p className="py-3 bg-gradient-to-r from-[#141518] to-[#141518] shadow-shadowOne text-center text-orange-500 text-base tracking-wide animate-bounce">
+                  <p className="py-3 bg-surface border border-surface text-center text-lightText text-base tracking-wide ">
                     {errMsg}
                   </p>
                 )}
                 {successMsg && (
-                  <p className="py-3 bg-gradient-to-r from-[#141518] to-[#141518] shadow-shadowOne text-center text-green-500 text-base tracking-wide animate-bounce">
+                  <p className="py-3 bg-surface border border-surface text-center text-lightText text-base tracking-wide ">
                     {successMsg}
                   </p>
                 )}

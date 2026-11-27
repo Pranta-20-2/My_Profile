@@ -71,7 +71,7 @@ const Testimonial = () => {
                 width: "12px",
                 height: "12px",
                 color: "blue",
-                background: "#ff014f",
+                background: "#e5e5e5",
                 borderRadius: "50%",
                 cursor: "pointer",
               }

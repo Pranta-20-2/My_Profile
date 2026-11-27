@@ -4,9 +4,9 @@ import { FadeIn } from "./FadeIn";
 
 const Footer = () => {
   return (
-    <FadeIn className="w-full py-10 h-auto border-b-[1px] border-b-black">
+    <FadeIn className="w-full py-10 h-auto border-b-[1px] border-b-surface">
       <div className="w-full h-full flex flex-col items-center gap-8">
-        <img className="w-32" src={logo} alt="logo" />
+        <img className="w-32 brightness-0" src={logo} alt="logo" />
         <div>
           <div className="flex gap-4">
             <a href="https://github.com/Pranta-20-2" target="_blank">
@@ -29,6 +29,9 @@ const Footer = () => {
             </a>
           </div>
         </div>
+        <p className="text-center text-mutedText text-base">
+          © {new Date().getFullYear()} Pranta Das. All rights reserved.
+        </p>
       </div>
     </FadeIn>
   );

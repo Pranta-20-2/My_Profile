@@ -1,123 +1,214 @@
 [
-    {
-        "id": 1,
-        "img":"https://i.ibb.co/VB21C07/Craft.jpg",
-        "title":"Craft Palace - Fullstack Project",
-        "des":"An art and craft page for creating, buying, and selling curated pieces, offering clients direct purchase from the website.",
-        "technologies": "HTML5, TAILWIND CSS, REACT JS, FIREBASE, RECAT HOOK, NODE JS, EXPRESS JS, VERCEL, MONGO DB",
-        "ClientLink":"https://github.com/Pranta-20-2/Craft_Palace_Client",
-        "ServerLink":"https://github.com/Pranta-20-2/Craft_Palace_Server",
-        "LiveLink": "https://art-craft-store-919cb.web.app/"
-        
-
-    },
-    {
-        "id": 2,
-        "img":"https://i.ibb.co/r6DTCPk/QuCome.png",
-        "title":"QuCome Blog - Fullstack Project",
-        "des":" A blog page for browsing by category, adding to wishlist, and highlighting longest entries for easy discovery and access.",
-        "technologies": "HTML5, TAILWIND CSS, REACT JS, FIREBASE, RECAT HOOK, NODE JS, EXPRESS JS, VERCEL, MONGO DB",
-        "ClientLink":"https://github.com/Pranta-20-2/QuCome_Blog",
-        "ServerLink":"https://github.com/Pranta-20-2/QuCome_Blog_Server",
-        "LiveLink": "https://solosphere-86e7a.web.app/"
-        
-
-    },
-    {
-        "id": 3,
-        "img":"https://i.ibb.co/4Kn07dG/Real-State.png",
-        "title":"Real State Project",
-        "des":" Develop a responsive real estate page with house details, cart management, profile updates, and Firebase Authentication.",
-        "technologies": " REACT, FIREBASE, JAVASCRIPT HTML5, CSS, TAILWIND CSS, SURGE",
-        "ClientLink":"https://github.com/Pranta-20-2/Real-State-Project",
-        "ServerLink": null,
-        "LiveLink": "https://realstate-project-63070.web.app/"
-        
-
-    },
-    {
-        "id": 4,
-        "img":"https://i.ibb.co/g7zXhLL/Book.png",
-        "title":"BOOK LIBRARY",
-        "des":" In this project, users choose books, save to wish or read lists, and view sorted lists by their preferences.",
-        "technologies": "REACT, JAVASCRIPT HTML5, CSS, TAILWIND CSS, SURGE ",
-        "ClientLink":"https://github.com/Pranta-20-2/Book_Library",
-        "ServerLink": null,
-        "LiveLink": "https://pr-ass-8-book-library.surge.sh/books"
-        
-
-    },
-    {
-        "id": 5,
-        "img":"https://i.ibb.co/YyswR87/Got-Recipe.png",
-        "title":"Got Recipe",
-        "des":" Here Users choose food, add to preparing list, calculate total time and calories, and prevent duplicate entries in the cook chart.",
-        "technologies": "REACT, JAVASCRIPT HTML5, CSS, TAILWIND CSS, SURGE ",
-        "ClientLink":"https://github.com/Pranta-20-2/GOT_Recipe_React",
-        "ServerLink": null,
-        "LiveLink": "https://pr-assignment-07.surge.sh/"
-        
-
-    },
-    {
-        "id": 6,
-        "img":"https://i.ibb.co/JHvp525/To-Click.png",
-        "title":"To Click",
-        "des":" This beginner-level HTML, CSS, and JavaScript website allows users to easily bookmark books. It is responsive and a great practice project for HTML and CSS.",
-        "technologies": " JAVASCRIPT HTML5, CSS, TAILWIND CSS, SURGE",
-        "ClientLink":"https://github.com/Pranta-20-2/ToClick",
-        "ServerLink":null,
-        "LiveLink": "https://pr-assignment-06.surge.sh/"
-        
-
-    },
-    {
-        "id": 7,
-        "img":"https://i.ibb.co/yYCZhqj/Hockey.png",
-        "title":"HOCKEY'S PRACTICE WEBSITE",
-        "des":" THE WEB PROJECT, UTILIZING HTML, CSS, AND TAILWIND, SEAMLESSLY ADAPTS FOR MOBILE AND MEDIUM SCREENS, PRIORITIZING USER EXPERIENCE WITH SLEEK DESIGN.",
-        "technologies": "HTML5, CSS, TAILWIND CSS",
-        "ClientLink":"https://github.com/Pranta-20-2/B9A3_Hockey-s_Web",
-        "ServerLink": null,
-        "LiveLink": "https://pranta-20-2.github.io/B9A3_Hockey-s_Web/"
-        
-
-    },
-    {
-        "id": 8,
-        "img":"https://i.ibb.co/nzhP1qR/Pick-travel.png",
-        "title":"Pick Travel",
-        "des":" THE WEB PROJECT, UTILIZING HTML, CSS, AND TAILWIND, SEAMLESSLY ADAPTS FOR MOBILE AND MEDIUM SCREENS, PRIORITIZING USER EXPERIENCE WITH SLEEK DESIGN.",
-        "technologies": "HTML5, CSS, TAILWIND CSS",
-        "ClientLink":"https://github.com/Pranta-20-2/B9A2_Peak_travel",
-        "ServerLink": null,
-        "LiveLink": "https://pranta-20-2.github.io/B9A2_Peak_travel/"
-        
-
-    },
-    {
-        "id": 9,
-        "img":"https://i.ibb.co/tKWG1Rt/9.jpg ",
-        "title":"RentPro - QA Project",
-        "des":"This QA project includes a report where my team and I implement test cases and conduct testing.",
-        "technologies": "UNIT TESTING, MANUAL TESTING",
-        "ClientLink":"https://github.com/Pranta-20-2/RentPro-QA",
-        "ServerLink": null,
-        "LiveLink": "https://github.com/Pranta-20-2/RentPro-QA"
-        
-
-    },
-    {
-        "id": 10,
-        "img":"https://i.ibb.co/VvbJ9gS/1.jpg ",
-        "title":"Data SCience Work",
-        "des":"In this project, I implemented KNN, Decision Tree, Regression, SVM, and other tasks using Python code. ",
-        "technologies": "JUPYTER NOTEBOOK, PYTHON",
-        "ClientLink":"https://github.com/Pranta-20-2/Data_Science",
-        "ServerLink": null,
-        "LiveLink": "https://github.com/Pranta-20-2/Data_Science"
-        
-
-    }
-
+  {
+    "id": 1,
+    "title": "Al Asdiqa Al Masia Hotel",
+    "role": "Independent client project",
+    "summary": "Manage your hotel with ease. Bookings, rooms, invoices, and reports — all in one modern dashboard.",
+    "highlights": [
+      "Independently developed, managed, and delivered a complete commercial hotel administration system.",
+      "Implemented secure user authentication, responsive UI routing, and client onboarding workflows."
+    ],
+    "technologies": ["React.js", "Next.js", "TypeScript", "Supabase", "PostgreSQL"],
+    "image": "/al-asdiqa-hotel.png",
+    "links": [
+      { "label": "Live demo", "href": "https://al-asdiqa-al-masia-hotel-project.vercel.app/" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Index Checker",
+    "role": "Backend developer · JB Connect Ltd",
+    "summary": "REST APIs and database migrations for a scalable indexing service.",
+    "highlights": [
+      "Developed robust REST APIs and took part in system architecture planning.",
+      "Designed and implemented database table migrations with cross-functional teams."
+    ],
+    "technologies": ["FastAPI", "Python", "SQL"]
+  },
+  {
+    "id": 3,
+    "title": "Media Sites",
+    "role": "Frontend developer · JB Connect Ltd",
+    "summary": "Reusable React interfaces and CMS article workflows for media properties.",
+    "highlights": [
+      "Built reusable React UI components and responsive page variants, including article management.",
+      "Supported CMS customization and live preview with PHP and WordPress."
+    ],
+    "technologies": ["React.js", "PHP", "WordPress"]
+  },
+  {
+    "id": 4,
+    "title": "Media Bridge",
+    "role": "Backend developer · JB Connect Ltd",
+    "summary": "Webhook onboarding between Media Bridge and Index Checker, with AWS-backed integrations.",
+    "highlights": [
+      "Built onboarding workflows between Media Bridge and Index Checker using webhooks.",
+      "Worked with AWS activity logs and backend integrations for enterprise workflows."
+    ],
+    "technologies": ["Laravel Filament", "AWS", "Webhooks"]
+  },
+  {
+    "id": 5,
+    "title": "AIO CDN & Open to AI",
+    "role": "Frontend developer · JB Connect Ltd",
+    "summary": "Next.js features and technical SEO so content is ready for search and AI systems.",
+    "highlights": [
+      "Developed frontend features in Next.js and applied AI Optimization concepts for AI-ready content structures.",
+      "Improved metadata, structured data, sitemaps, and indexing."
+    ],
+    "technologies": ["Next.js", "Technical SEO"]
+  },
+  {
+    "id": 6,
+    "title": "Education Portal",
+    "role": "Academic project",
+    "summary": "A secure portal for registration, roles, and administrative operations.",
+    "highlights": [
+      "Built authentication, role-based registration, and administrative CRUD operations.",
+      "Added automated mailer microservices and homework upload and submission pipelines."
+    ],
+    "technologies": ["NestJS", "TypeScript", "Node.js"]
+  },
+  {
+    "id": 7,
+    "title": "School Management System",
+    "role": "Frontend developer",
+    "summary": "A React school management interface with shared data fetching and UI components.",
+    "highlights": [
+      "Built frontend features for a React-based school management system.",
+      "Used TanStack Query for data fetching and shadcn/ui for reusable components."
+    ],
+    "technologies": ["React.js", "TanStack Query", "shadcn/ui"]
+  },
+  {
+    "id": 8,
+    "title": "XIM Call Management",
+    "role": "Frontend developer · JB Connect Ltd",
+    "summary": "A call-management interface with shared application state and data visualization.",
+    "highlights": [
+      "Built the React frontend for a call management website.",
+      "Managed application state with Redux and added graph and data visualization."
+    ],
+    "technologies": ["React.js", "Redux", "Data visualization"]
+  },
+  {
+    "id": 9,
+    "title": "Craft Palace",
+    "role": "Full-stack project",
+    "summary": "An art and craft store for creating, buying, and selling pieces, with purchase directly from the site.",
+    "image": "https://i.ibb.co/VB21C07/Craft.jpg",
+    "technologies": ["React", "Tailwind CSS", "Firebase", "Node.js", "Express", "MongoDB"],
+    "links": [
+      { "label": "Live demo", "href": "https://art-craft-store-919cb.web.app/" },
+      { "label": "Client", "href": "https://github.com/Pranta-20-2/Craft_Palace_Client" },
+      { "label": "Server", "href": "https://github.com/Pranta-20-2/Craft_Palace_Server" }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "QuCome Blog",
+    "role": "Full-stack project",
+    "summary": "A blog where visitors browse by category, save posts to a wishlist, and find the longest entries.",
+    "image": "https://i.ibb.co/r6DTCPk/QuCome.png",
+    "technologies": ["React", "Tailwind CSS", "Firebase", "Node.js", "Express", "MongoDB"],
+    "links": [
+      { "label": "Live demo", "href": "https://solosphere-86e7a.web.app/" },
+      { "label": "Client", "href": "https://github.com/Pranta-20-2/QuCome_Blog" },
+      { "label": "Server", "href": "https://github.com/Pranta-20-2/QuCome_Blog_Server" }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "RoundCity Real Estate",
+    "role": "Frontend project",
+    "summary": "A responsive real estate page with property details, cart management, profile updates, and Firebase authentication.",
+    "image": "https://i.ibb.co/4Kn07dG/Real-State.png",
+    "technologies": ["React", "Firebase", "JavaScript", "Tailwind CSS"],
+    "links": [
+      { "label": "Live demo", "href": "https://realstate-project-63070.web.app/" },
+      { "label": "Source", "href": "https://github.com/Pranta-20-2/Real-State-Project" }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Book Library",
+    "role": "Frontend project",
+    "summary": "Users choose books, save them to wish or read lists, and sort those lists.",
+    "image": "https://i.ibb.co/g7zXhLL/Book.png",
+    "technologies": ["React", "JavaScript", "Tailwind CSS"],
+    "links": [
+      { "label": "Live demo", "href": "https://pr-ass-8-book-library.surge.sh/books" },
+      { "label": "Source", "href": "https://github.com/Pranta-20-2/Book_Library" }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Got Recipe",
+    "role": "Frontend project",
+    "summary": "Users pick dishes, add them to a preparing list, and see total time and calories without duplicate entries.",
+    "image": "https://i.ibb.co/YyswR87/Got-Recipe.png",
+    "technologies": ["React", "JavaScript", "Tailwind CSS"],
+    "links": [
+      { "label": "Live demo", "href": "https://pr-assignment-07.surge.sh/" },
+      { "label": "Source", "href": "https://github.com/Pranta-20-2/GOT_Recipe_React" }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "To Click",
+    "role": "Frontend project",
+    "summary": "A responsive bookmarking page built with HTML, CSS, and JavaScript.",
+    "image": "https://i.ibb.co/JHvp525/To-Click.png",
+    "technologies": ["JavaScript", "HTML", "Tailwind CSS"],
+    "links": [
+      { "label": "Live demo", "href": "https://pr-assignment-06.surge.sh/" },
+      { "label": "Source", "href": "https://github.com/Pranta-20-2/ToClick" }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Hockey's",
+    "role": "Frontend project",
+    "summary": "A responsive hockey practice page built with HTML, CSS, and Tailwind.",
+    "image": "https://i.ibb.co/yYCZhqj/Hockey.png",
+    "technologies": ["HTML", "CSS", "Tailwind CSS"],
+    "links": [
+      { "label": "Live demo", "href": "https://pranta-20-2.github.io/B9A3_Hockey-s_Web/" },
+      { "label": "Source", "href": "https://github.com/Pranta-20-2/B9A3_Hockey-s_Web" }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Pick Travel",
+    "role": "Frontend project",
+    "summary": "A responsive travel page built with HTML, CSS, and Tailwind.",
+    "image": "https://i.ibb.co/nzhP1qR/Pick-travel.png",
+    "technologies": ["HTML", "CSS", "Tailwind CSS"],
+    "links": [
+      { "label": "Live demo", "href": "https://pranta-20-2.github.io/B9A2_Peak_travel/" },
+      { "label": "Source", "href": "https://github.com/Pranta-20-2/B9A2_Peak_travel" }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "RentPro",
+    "role": "QA project",
+    "summary": "A quality-assurance project with written test cases and manual testing.",
+    "image": "https://i.ibb.co/tKWG1Rt/9.jpg",
+    "technologies": ["Unit testing", "Manual testing"],
+    "links": [
+      { "label": "Source", "href": "https://github.com/Pranta-20-2/RentPro-QA" }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Data Science Work",
+    "role": "Course project",
+    "summary": "Applied KNN, decision tree, regression, and SVM models in Python.",
+    "image": "https://i.ibb.co/VvbJ9gS/1.jpg",
+    "technologies": ["Python", "Jupyter"],
+    "links": [
+      { "label": "Source", "href": "https://github.com/Pranta-20-2/Data_Science" }
+    ]
+  }
 ]

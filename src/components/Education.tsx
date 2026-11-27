@@ -1,66 +1,57 @@
-import { motion } from "framer-motion";
 import ResumeCard from "./ResumeCard";
 
 const Education = () => {
   return (
-    <motion.div
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1, transition: { duration: 0.5 } }}
-      className="w-full flex flex-col lgl:flex-row gap-10 lgl:gap-20"
-    >
-      {/* part one */}
-      <div className="w-full md:w-1/2">
-        <div className="py-6 lgl:py-12 font-titleFont flex flex-col gap-4">
-          <p className="text-sm text-designColor tracking-[4px]">2017 - 2024</p>
-          <h2 className="text-3xl md:text-4xl font-bold">Education Quality</h2>
-        </div>
-        <div className="mt-6 lgl:mt-14 w-full h-[1000px] border-l-[6px] border-l-black border-opacity-30 flex flex-col gap-10">
+    <div className="mt-10 grid grid-cols-1 lgl:grid-cols-2 gap-10">
+      <div>
+        <h2 className="text-2xl font-titleFont font-semibold text-lightText mb-6">Experience</h2>
+        <div className="flex flex-col gap-4">
           <ResumeCard
-            title="BSc in Computer Science"
-            subTitle="American International University- Bangladesh"
-            year= "2020 - 2024"
-            result="3.83/4"
-         
+            title="Software Engineer"
+            subTitle="JB Connect Ltd · Dhaka, Bangladesh"
+            meta="Jun 2024 – Present"
+            points={[
+              "Develop and maintain web applications and backend services with React, Next.js, FastAPI, Laravel, and PHP.",
+              "Build reusable, responsive components and connect them to REST APIs.",
+              "Contribute to system architecture and database migrations.",
+              "Use Redux and modern data fetching across React applications.",
+              "Connect services with webhooks and backend integrations.",
+              "Customize WordPress and PHP for articles, CMS features, and live preview.",
+              "Improve Next.js technical SEO: metadata, structured data, sitemaps, and indexing.",
+            ]}
           />
           <ResumeCard
-            title="Higher Secondary School Certificate"
-            subTitle="Govt. City College Chattogram "
-            year= "2017 - 2019"
-            result="4.75/5"
-           
+            title="App & Web Developer Trainee"
+            subTitle="Programee · Remote, Bangladesh"
+            meta="Feb 2024 – Apr 2024"
+            points={[
+              "Built and maintained web applications with React.js and Node.js.",
+              "Contributed to an e-learning application and its user flows.",
+            ]}
+          />
+        </div>
+      </div>
+      <div>
+        <h2 className="text-2xl font-titleFont font-semibold text-lightText mb-6">Education</h2>
+        <div className="flex flex-col gap-4">
+          <ResumeCard
+            title="B.Sc. in Computer Science and Engineering"
+            subTitle="American International University-Bangladesh"
+            meta="2020 – 2024 · 3.84/4"
+          />
+          <ResumeCard
+            title="Higher Secondary Certificate"
+            subTitle="Govt. City College, Chattogram"
+            meta="2017 – 2019 · 4.75/5"
           />
           <ResumeCard
             title="Secondary School Certificate"
             subTitle="St. Placide’s High School, Chattogram"
-            year= "2017"
-            result="5.00/5"
+            meta="2017 · 5.00/5"
           />
         </div>
       </div>
-      {/* part Two */}
-
-      <div className="w-full md:w-1/2">
-        <div className="py-6 lgl:py-12 font-titleFont flex flex-col gap-4">
-          <p className="text-sm text-designColor tracking-[4px]">Feb 2024 - Running</p>
-          <h2 className="text-3xl md:text-4xl font-bold">Work Experience</h2>
-        </div>
-        <div className="mt-6 lgl:mt-14 w-full h-[1000px] border-l-[6px] border-l-black border-opacity-30 flex flex-col gap-10">
-          <ResumeCard
-            title="Software Engineer"
-            subTitle="Japan Bangladesh (JB) Connect Limited"
-            result="Bangladesh"
-            year="Here i am working as a Software Engineer. INITALLY I AM WORKING IN THE XIM PROJECT WHICH IS CALL CENTER BASED PROJECT AND I AM WORKING AS A FRONTEND DEVELOPER. HERE I AM WORKING WITH THE REACTJS, REDUX, TAILWIND CSS, JAVASCRIPT, HTML, CSS, AND ALSO WORKING WITH THE REST API. NOW I AM WORKING ON CMS OWLET PROJECT WHICH IS A CMS BASED PROJECT."	
-          />
-          <ResumeCard
-            title="App & Web Developer Trainee"
-            subTitle="Intern at Programee"
-            result="Bangladesh"
-            year="Here i am working as a App & Web developer trainee. I am working with the Programee Development team to build their website using ReactJS and NodeJS.
-            I am successfully developing an advanced e-learning app, handling IJI design and blueprint scripting in Unreal Engine 5."
-          />
-        </div>
-      </div>
-    </motion.div>
+    </div>
   );
 };
 

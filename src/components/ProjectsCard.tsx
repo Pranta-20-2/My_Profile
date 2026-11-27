@@ -1,80 +1,72 @@
-import { useState } from 'react';
-import { BsGithub } from "react-icons/bs";
-import Tilt from 'react-parallax-tilt';
-import AOS from 'aos';
-import 'aos/dist/aos.css';
+type ProjectLink = {
+  label: string;
+  href: string;
+};
 
-AOS.init({
-  duration: 1000,
-  easing: 'ease',
-  once: true,
-  mirror: false,
-});
+type Project = {
+  title: string;
+  role?: string;
+  summary: string;
+  highlights?: string[];
+  technologies?: string[];
+  image?: string;
+  links?: ProjectLink[];
+};
 
-const ProjectsCard = ({ project }: any) => {
-  const [hover, setHover] = useState(false);
-  const { img, title, des, technologies, ClientLink, ServerLink, LiveLink } = project;
+const ProjectsCard = ({ project }: { project: Project }) => {
+  const { image, title, role, summary, highlights = [], technologies = [], links = [] } = project;
 
   return (
-    <Tilt tiltEnable={false} glareEnable={true} glareMaxOpacity={0.3} glareColor="#ffffff" glarePosition="bottom" glareBorderRadius="20px">
-      <div className="w-full p-4 xl:p-4 h-full rounded-lg shadow-shadowOne bg-gradient-to-r from-bodyColor to-[#202327] group hover:bg-gradient-to-b hover:from-gray-900 hover:gray-900 transition-colors duration-1000 gap-4 flex flex-col relative" data-aos="zoom-in">
-        <div className="w-full overflow-hidden rounded-lg">
-
-          <img
-            className="w-full h-[250px] object-cover group-hover:scale-110 duration-300 cursor-pointer"
-            src={img}
-            alt={title}
-          />
-        </div>
-
-        <div className="w-full mt-5 flex flex-col gap-6">
-          <div>
-            <div className=" flex items-center justify-between">
-              <h3 className="text-xl uppercase text-[#f6cd65] font-normal cursor-pointer">
-                {title}
-              </h3>
-            </div>
-            <p className="text-sm tracking-wide mt-3 hover:text-gray-100 duration-300">
-              {des}
-            </p>
-            <p className="text-sm tracking-wide mt-3 hover:text-gray-100 duration-300">
-              Technology: {technologies}
-            </p>
-
-            <button className="btn mt-5 flex mx-auto hover:text-designColor duration-300 cursor-pointer">
-              <a href={LiveLink} target="_blank">See the demo</a>
-            </button>
-
-            <div className="absolute top-8 right-5 text-lg h-10 rounded-full   text-gray-400 inline-flex cursor-pointer "
-              onMouseEnter={() => setHover(true)}
-              onClick={() => setHover(false)}
-
-            >
-              <span className=' bg-black w-10 h-10 rounded-full  inline-flex justify-center items-center' >
-                <BsGithub />
+    <article className="h-full rounded-lg border border-surface bg-bodyColor overflow-hidden flex flex-col transition-colors duration-300 hover:border-designColor">
+      {image ? (
+        <img
+          className="w-full h-60 object-cover object-top"
+          src={image}
+          alt={title}
+        />
+      ) : null}
+      <div className="p-6 flex flex-col gap-4 flex-1">
+        {role ? (
+          <p className="text-xs uppercase tracking-[0.18em] text-designColor">{role}</p>
+        ) : null}
+        <h3 className="text-xl font-titleFont text-lightText">{title}</h3>
+        <p className="text-sm leading-6 text-mutedText">{summary}</p>
+        {highlights.length > 0 ? (
+          <ul className="list-disc pl-4 space-y-2 text-sm leading-6 text-lightText">
+            {highlights.map((item) => (
+              <li key={item}>{item}</li>
+            ))}
+          </ul>
+        ) : null}
+        {technologies.length > 0 ? (
+          <div className="flex flex-wrap gap-2">
+            {technologies.map((tech) => (
+              <span
+                key={tech}
+                className="text-xs text-mutedText border border-surface bg-surface rounded-full px-3 py-1"
+              >
+                {tech}
               </span>
-              {hover && (
-                <div className="absolute mt-10 w-full text-white rounded-md ">
-                  <div className='gap-5 w-full space-y-2'>
-                    {ClientLink == null ? <></> : (
-                      <button className=" btn text-designColor duration-300 cursor-pointer">
-                        <a href={ClientLink} target="_blank">Client Link</a>
-                      </button>
-                    )}
-                    {ServerLink == null ? <></> : (
-                      <button className="btn  text-designColor duration-300 cursor-pointer">
-                        <a href={ServerLink} target="_blank">Server Link</a>
-                      </button>
-                    )}
-                  </div>
-                </div>
-              )}
-            </div>
-
+            ))}
           </div>
-        </div>
+        ) : null}
+        {links.length > 0 ? (
+          <div className="mt-auto pt-2 flex flex-wrap gap-3">
+            {links.map((link) => (
+              <a
+                key={link.href + link.label}
+                href={link.href}
+                target="_blank"
+                rel="noreferrer"
+                className="text-sm text-lightText border border-surface rounded-md px-3 py-2 hover:border-designColor hover:text-designColor transition-colors duration-300"
+              >
+                {link.label}
+              </a>
+            ))}
+          </div>
+        ) : null}
       </div>
-    </Tilt>
+    </article>
   );
 };
 

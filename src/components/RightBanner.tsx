@@ -9,7 +9,7 @@ const RightBanner = () => {
         src={bannerImg}
         alt="bannerImg"
       />
-      <div className="absolute w-[350px] h-[300px] lgl:w-[400px] lgl:h-[520px] bg-gradient-to-r from-[#1e2024] to-[#0B1120] shadow-shadowOne flex justify-center items-center rounded-full"></div>
+      <div className="absolute w-[350px] h-[300px] lgl:w-[400px] lgl:h-[520px] bg-surface flex justify-center items-center rounded-full"></div>
     </FadeIn>
   );
 };

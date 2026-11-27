@@ -12,10 +12,10 @@ export function FadeIn(props: any) {
   return (
     <motion.div
       variants={{
-        hidden: { opacity: 0, y: shouldReduceMotion ? 0 : 50 },
-        visible: { opacity: 1.5, y: 0 },
+        hidden: { opacity: 0, y: shouldReduceMotion ? 0 : 12 },
+        visible: { opacity: 1, y: 0 },
       }}
-      transition={{ duration: 1 }}
+      transition={{ duration: 0.45, ease: "easeOut" }}
       {...(isInStaggerGroup
         ? {}
         : {
